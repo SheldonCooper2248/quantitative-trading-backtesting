@@ -76,7 +76,17 @@ These visualizations help examine the behaviour of the strategy under different 
 - Moving-average strategies may generate false signals in sideways markets.
 - Backtested performance may differ from actual trading performance due to transaction costs and slippage.
 
-## 9. Author
+## 9. Results and Visualizations
+
+### 1. TCS Daily Log Return Distribution
+
+![TCS Daily Log Return Distribution](tcs_daily_log_return_distribution.png)
+
+### 2. TCS Strategy vs Buy-and-Hold
+
+![TCS Strategy vs Buy-and-Hold](tcs_strategy_vs_buy_and_hold.png)
+
+## 10. Author
 
 **Garvit Ahuja**
 
